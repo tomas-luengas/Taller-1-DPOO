@@ -1,0 +1,13 @@
+tipo:Extra:1800:50.0
+tipo:Corriente:14500:70.0
+tipo:Disel:15000:100.0
+tipo:Plus:20000:250.0
+surtidor:Ana Maria:Extra:0.0:Corriente:0.0:Disel:0.0:Plus:0.0
+surtidor:Ruben:Extra:0.0:Corriente:0.0:Disel:0.0:Plus:0.0
+surtidor:Juan jose:Extra:0.0:Corriente:0.0:Disel:0.0:Plus:0.0
+surtidor:Tomas:Extra:0.0:Corriente:0.0:Disel:0.0:Plus:0.0
+empleado:Ruben:0
+empleado:Tomas:0
+empleado:Juan jose:0
+empleado:Ana Maria:0
+empleado:Juan camilo:0
